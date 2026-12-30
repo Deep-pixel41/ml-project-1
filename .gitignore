@@ -1,0 +1,11 @@
+﻿.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+.env
